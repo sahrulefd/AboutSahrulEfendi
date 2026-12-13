@@ -322,7 +322,7 @@
               class="w-12 h-12 rounded-xl bg-accent/10 border border-accent/20 flex items-center justify-center text-accent group-hover:bg-accent group-hover:text-darkbg transition-colors duration-300 mb-4">
               <i class="fas fa-award text-xl"></i>
             </div>
-            <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-2">14</h3>
+            <h3 class="text-3xl sm:text-4xl font-extrabold text-slate-900 tracking-tight mb-2">16</h3>
             <p class="text-xs sm:text-sm font-semibold text-slate-600 uppercase tracking-wide"
               data-translate="about-stat-certs">Sertifikat</p>
           </div>
@@ -1393,6 +1393,54 @@
           </div>
         </div>
 
+        <!-- Sertifikat 15 -->
+        <div
+          class="glass-panel rounded-2xl border border-white/10 p-3 flex flex-col justify-between group cursor-pointer cert-card"
+          data-year="2025"
+          onclick="openCertModal(15, 'CCNA: Introduction to Networks', 'Cisco Networking Academy (UIR)', '2025', 'img/sertifikat 15.png')">
+          <div class="h-44 rounded-xl overflow-hidden mb-4 relative">
+            <img src="img/sertifikat 15.png" alt="CCNA: Introduction to Networks Certificate"
+              class="w-full h-full object-cover group-hover:scale-105 duration-500">
+            <div
+              class="absolute inset-0 bg-darkbg/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <span class="text-white text-xs font-bold bg-primary/95 px-3 py-1.5 rounded-full"><i
+                  class="fas fa-eye mr-1"></i> Preview</span>
+            </div>
+          </div>
+          <div class="px-2 pb-2">
+            <span class="text-[10px] font-extrabold text-accent uppercase tracking-wider">Cisco Networking</span>
+            <h4 class="text-sm font-bold text-white truncate mt-1">CCNA: Introduction to Networks</h4>
+            <div class="flex items-center justify-between mt-3">
+              <span class="text-[11px] text-gray-500">2025</span>
+              <span class="text-[11px] font-semibold text-gray-400">NetAcad UIR</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sertifikat 16 -->
+        <div
+          class="glass-panel rounded-2xl border border-white/10 p-3 flex flex-col justify-between group cursor-pointer cert-card"
+          data-year="2026"
+          onclick="openCertModal(16, 'Getting Started with Cisco Packet Tracer', 'Cisco Networking Academy', '2026', 'img/sertifikat 16.png')">
+          <div class="h-44 rounded-xl overflow-hidden mb-4 relative">
+            <img src="img/sertifikat 16.png" alt="Getting Started with Cisco Packet Tracer Certificate"
+              class="w-full h-full object-cover group-hover:scale-105 duration-500">
+            <div
+              class="absolute inset-0 bg-darkbg/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+              <span class="text-white text-xs font-bold bg-primary/95 px-3 py-1.5 rounded-full"><i
+                  class="fas fa-eye mr-1"></i> Preview</span>
+            </div>
+          </div>
+          <div class="px-2 pb-2">
+            <span class="text-[10px] font-extrabold text-accent uppercase tracking-wider">Cisco Networking</span>
+            <h4 class="text-sm font-bold text-white truncate mt-1">Getting Started with Packet Tracer</h4>
+            <div class="flex items-center justify-between mt-3">
+              <span class="text-[11px] text-gray-500">2026</span>
+              <span class="text-[11px] font-semibold text-gray-400">Cisco NetAcad</span>
+            </div>
+          </div>
+        </div>
+
       </div>
 
     </div>
@@ -1656,9 +1704,28 @@
             <!-- Anti-Captcha Formsubmit options -->
             <input type="hidden" name="_captcha" value="false">
 
-            <button type="submit"
+            <!-- Inline Status & Fallback Box (prevents leaving page on FormSubmit 521) -->
+            <div id="contact-status-box" class="hidden rounded-xl p-4 text-sm border" role="status" aria-live="polite">
+              <p id="contact-status-text" class="font-semibold m-0" style="color: #0f172a;"></p>
+              <div id="contact-fallback-actions" class="hidden flex-wrap gap-3 mt-3">
+                <a id="contact-fallback-mailto" href="mailto:sahrulefendi160405@gmail.com"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-xs font-bold transition-colors"
+                  style="color: #ffffff;">
+                  <i class="fas fa-envelope" aria-hidden="true"></i>
+                  <span>Kirim via Aplikasi Email</span>
+                </a>
+                <a id="contact-fallback-wa" href="https://wa.me/6285833107599" target="_blank" rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-xs font-bold transition-colors"
+                  style="color: #ffffff;">
+                  <i class="fab fa-whatsapp" aria-hidden="true"></i>
+                  <span>Kirim via WhatsApp</span>
+                </a>
+              </div>
+            </div>
+
+            <button id="contact-submit-btn" type="submit"
               class="btn-primary w-full py-4 rounded-xl text-sm font-extrabold uppercase text-white tracking-wider flex items-center justify-center gap-2">
-              <i class="fas fa-paper-plane text-xs"></i> <span data-translate="contact-button">Kirim Pesan</span>
+              <i class="fas fa-paper-plane text-xs"></i> <span data-translate="contact-button" style="color: #ffffff;">Kirim Pesan</span>
             </button>
           </form>
         </div>
@@ -1878,6 +1945,14 @@
       14: {
         id: "Sertifikat peserta pelatihan Webinar Pemanfaatan Artificial Intelligence (AI) untuk Akademik dan Penelitian yang diselenggarakan oleh Perpustakaan H. Soeman H.S Universitas Islam Riau pada 29 September 2026 (No: 233510312 /AI/5-PSTK/2026).",
         en: "Participant certificate for the training webinar 'Utilization of Artificial Intelligence (AI) for Academics and Research' organized by H. Soeman H.S Library, Universitas Islam Riau on September 29, 2026 (No: 233510312 /AI/5-PSTK/2026)."
+      },
+      15: {
+        id: "Sertifikat kelulusan CCNA: Introduction to Networks dari program Cisco Networking Academy yang diselenggarakan oleh Universitas Islam Riau (Instruktur: Apri Siswanto, selesai pada 27 Juli 2025).",
+        en: "Certificate of completion for CCNA: Introduction to Networks offered by Universitas Islam Riau through the Cisco Networking Academy program (Instructor: Apri Siswanto, completed on July 27, 2025)."
+      },
+      16: {
+        id: "Sertifikat kelulusan kursus Getting Started with Cisco Packet Tracer dari program Cisco Networking Academy (selesai pada 12 Desember 2026, Cert ID: 2c7b747f-9db6-458e-8142-a377ed8ee08c).",
+        en: "Certificate of completion for Getting Started with Cisco Packet Tracer through the Cisco Networking Academy program (completed on December 12, 2026, Cert ID: 2c7b747f-9db6-458e-8142-a377ed8ee08c)."
       }
     };
 
@@ -2076,21 +2151,127 @@
       }, 5000);
     }
 
-    // Contact Form validations & trigger actions
+    // Contact Form AJAX submit + graceful Mailto/WhatsApp fallback (prevents FormSubmit 521 redirect)
     const contactForm = document.getElementById('contact-form');
+    const contactSubmitBtn = document.getElementById('contact-submit-btn');
+    const contactStatusBox = document.getElementById('contact-status-box');
+    const contactStatusText = document.getElementById('contact-status-text');
+    const contactFallbackActions = document.getElementById('contact-fallback-actions');
+    const contactFallbackMailto = document.getElementById('contact-fallback-mailto');
+    const contactFallbackWa = document.getElementById('contact-fallback-wa');
+
     if (contactForm) {
-      contactForm.addEventListener('submit', function (e) {
+      contactForm.addEventListener('submit', async function (e) {
+        e.preventDefault();
+
         const nameVal = document.getElementById('form-name').value.trim();
         const emailVal = document.getElementById('form-email').value.trim();
+        const subjectVal = document.getElementById('form-subject').value.trim();
+        const messageVal = document.getElementById('form-message').value.trim();
 
-        if (nameVal === "" || emailVal === "") {
-          e.preventDefault();
-          showToast("Error Validation", "Name and Email are required fields.", "error");
+        if (contactFallbackActions) {
+          contactFallbackActions.classList.add('hidden');
+          contactFallbackActions.classList.remove('flex');
+        }
+
+        if (!nameVal || !emailVal || !subjectVal || !messageVal) {
+          showToast("Validasi Form", "Nama, email, subjek, dan pesan wajib diisi.", "error");
+          if (contactStatusBox && contactStatusText) {
+            contactStatusBox.className = 'rounded-xl p-4 text-sm border bg-rose-50 border-rose-200';
+            contactStatusText.style.color = '#991b1b';
+            contactStatusText.textContent = 'Mohon lengkapi semua kolom sebelum mengirim pesan.';
+          }
           return;
         }
 
-        // Success Toast Notification trigger (let form continue submit via action API)
-        showToast("Message Sent", "Terima kasih, pesan Anda berhasil dikirim!", "success");
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(emailVal)) {
+          showToast("Email Tidak Valid", "Masukkan format alamat email yang benar.", "error");
+          if (contactStatusBox && contactStatusText) {
+            contactStatusBox.className = 'rounded-xl p-4 text-sm border bg-rose-50 border-rose-200';
+            contactStatusText.style.color = '#991b1b';
+            contactStatusText.textContent = 'Format email tidak valid (contoh: nama@domain.com).';
+          }
+          return;
+        }
+
+        // Pre-fill fallback links with user's message
+        const mailBody = `Nama: ${nameVal}\nEmail: ${emailVal}\n\nPesan:\n${messageVal}`;
+        if (contactFallbackMailto) {
+          contactFallbackMailto.href = `mailto:sahrulefendi160405@gmail.com?subject=${encodeURIComponent(subjectVal)}&body=${encodeURIComponent(mailBody)}`;
+        }
+        if (contactFallbackWa) {
+          const waMsg = `Halo Sahrul, saya ${nameVal} (${emailVal}).\nSubjek: ${subjectVal}\n\n${messageVal}`;
+          contactFallbackWa.href = `https://wa.me/6285833107599?text=${encodeURIComponent(waMsg)}`;
+        }
+
+        const originalBtnHTML = contactSubmitBtn ? contactSubmitBtn.innerHTML : '';
+        if (contactSubmitBtn) {
+          contactSubmitBtn.disabled = true;
+          contactSubmitBtn.innerHTML = '<i class="fas fa-spinner fa-spin text-xs"></i> <span style="color:#ffffff;">Mengirim...</span>';
+        }
+        if (contactStatusBox && contactStatusText) {
+          contactStatusBox.className = 'rounded-xl p-4 text-sm border bg-blue-50 border-blue-200';
+          contactStatusText.style.color = '#1e3a8a';
+          contactStatusText.textContent = 'Sedang mengirim pesan Anda...';
+        }
+
+        const controller = new AbortController();
+        const timeoutId = setTimeout(() => controller.abort(), 6500);
+
+        try {
+          const response = await fetch('https://formsubmit.co/ajax/sahrulefendi160405@gmail.com', {
+            method: 'POST',
+            headers: {
+              'Content-Type': 'application/json',
+              'Accept': 'application/json'
+            },
+            body: JSON.stringify({
+              name: nameVal,
+              email: emailVal,
+              subject: subjectVal,
+              message: messageVal,
+              _subject: `[Portfolio] ${subjectVal}`,
+              _captcha: 'false'
+            }),
+            signal: controller.signal
+          });
+
+          clearTimeout(timeoutId);
+
+          if (!response.ok) {
+            throw new Error(`HTTP ${response.status}`);
+          }
+
+          const result = await response.json();
+          if (result && (result.success === 'true' || result.success === true)) {
+            showToast("Pesan Terkirim", "Terima kasih, pesan Anda berhasil dikirim!", "success");
+            if (contactStatusBox && contactStatusText) {
+              contactStatusBox.className = 'rounded-xl p-4 text-sm border bg-emerald-50 border-emerald-200';
+              contactStatusText.style.color = '#065f46';
+              contactStatusText.textContent = 'Pesan berhasil dikirim ke sahrulefendi160405@gmail.com. Terima kasih!';
+            }
+            contactForm.reset();
+          } else {
+            throw new Error('FormSubmit response did not confirm success');
+          }
+        } catch (err) {
+          clearTimeout(timeoutId);
+          showToast("Server Relay Sedang Gangguan", "Gunakan tombol Email atau WhatsApp di bawah form.", "error");
+          if (contactStatusBox && contactStatusText) {
+            contactStatusBox.className = 'rounded-xl p-4 text-sm border bg-amber-50 border-amber-200';
+            contactStatusText.style.color = '#92400e';
+            contactStatusText.textContent = 'Server FormSubmit sedang mengalami gangguan (Error 521 / timeout). Anda tetap dapat mengirim pesan yang sudah diketik lewat tombol di bawah ini:';
+          }
+          if (contactFallbackActions) {
+            contactFallbackActions.classList.remove('hidden');
+            contactFallbackActions.classList.add('flex');
+          }
+        } finally {
+          if (contactSubmitBtn) {
+            contactSubmitBtn.disabled = false;
+            contactSubmitBtn.innerHTML = originalBtnHTML;
+          }
+        }
       });
     }
 
